@@ -1,0 +1,254 @@
+{
+    "Misc": {
+        "Decrease Ped Population": false,
+        "Decrease Vehicle Population": false,
+        "Disable Kill Barriers": false,
+        "Disable Phone": false,
+        "Disable Phone While Typing": false,
+        "Freecam": false,
+        "Hide Hud": false,
+        "Mobile Radio": false,
+        "Model Swap": false,
+        "Show Coords": false,
+        "Show FPS": false,
+        "Text Label Editor": false
+    },
+    "Online": {
+        "Blacklist": false,
+        "Bypass Chat Profanity": false,
+        "Chat Commands": {
+            "Clone": false,
+            "Cops": false,
+            "Entity Spawner": false,
+            "Explode": false,
+            "Give Armor": false,
+            "Give Health": false,
+            "Give Weapons": false,
+            "Money Drop": false,
+            "Money Gun": false,
+            "Off The Radar": false,
+            "Time": false,
+            "Toggle": false,
+            "Vehicle Boost": false,
+            "Vehicle Delete": false,
+            "Vehicle Launch": false,
+            "Vehicle Repair": false,
+            "Vehicle Upgrade": false,
+            "Weather": false
+        },
+        "Cops Turn Blind Eye": false,
+        "Developer Mode": false,
+        "ESP": {
+            "Color": {
+                "Blue": 255,
+                "Green": 255,
+                "Red": 0
+            },
+            "Show Dimensions": false,
+            "Show Lines": false,
+            "Show Names": false,
+            "Toggle": false
+        },
+        "Info Spoofer": {
+            "Deaths": false,
+            "Deaths Value": 0,
+            "KD Ratio": false,
+            "KD Ratio Value": 0.0,
+            "Kills": false,
+            "Kills Value": 0,
+            "Mental State": false,
+            "Mental State Value": 0.0,
+            "Randomize Deaths": false,
+            "Randomize KD": false,
+            "Randomize Kills": false,
+            "Randomize Mental State": false,
+            "Randomize Rank": false,
+            "Randomize Wallet": false,
+            "Rank": false,
+            "Rank Value": 0,
+            "Wallet": false,
+            "Wallet Value": 0
+        },
+        "Name Changer": {
+            "Auto Apply": false,
+            "Name": ""
+        },
+        "No Idle Kick": false,
+        "No Orbital Cannon Cooldown": false,
+        "Off The Radar": false,
+        "Protection": {
+            "Entity Blocker": {
+                "Objects": false,
+                "Peds": false,
+                "Pickups": false,
+                "Vehicles": false
+            },
+            "Misc": {
+                "Attached Player": false,
+                "Attachments": false,
+                "Blaming": false,
+                "Cargo Planes": false,
+                "Cash Drop Transactions": false,
+                "Clones": false,
+                "Instant Crash": true,
+                "Show Vote Kicks": true,
+                "Trap Objects": false
+            },
+            "Network Events": {
+                "Explosions": false,
+                "Fire": false,
+                "Freeze": false,
+                "Particle Effects": false,
+                "Sounds": false,
+                "Take Weapons": false,
+                "Time": false,
+                "Vehicle Control": false,
+                "Weather": false
+            },
+            "Presence Events": {
+                "Cash Correction Screen": false,
+                "Crew Text Message": false,
+                "Text Message": false
+            },
+            "Responses": {
+                "Attachment on Money Beggar": false,
+                "Attachment on Report Threat": false,
+                "Blacklist on Explode": false,
+                "Blacklist on Freeze": false,
+                "Blacklist on Script Event Kick": false,
+                "Disable Entities from Attackers": false,
+                "Disable Script Events from Attackers": false,
+                "Kick on IP Reveal": false,
+                "Kick on Report": true,
+                "Kick on Script Event Kick": false,
+                "Kick on Vote Kick": true,
+                "Redirect Attachments": false,
+                "Redirect Freeze": false
+            },
+            "Script Events": {
+                "Allow Friends": false,
+                "Apartment Invite": false,
+                "Bribe Authorities": false,
+                "Camera Reset": false,
+                "Disable Vehicle": false,
+                "Insurance Message Spam": false,
+                "Invite Notification Spam": false,
+                "Kick": true,
+                "Off The Radar": false,
+                "Organization Ban": false,
+                "Organization Kick": false,
+                "Send To Job Screen": false,
+                "Session Notification Spam": false,
+                "Sound": false,
+                "Vehicle Kick": false
+            }
+        },
+        "Reveal Hidden Players": false,
+        "Rockstar Employee Detection": {
+            "Bail to Single Player": false,
+            "Check RIDS": false,
+            "Notify": true,
+            "Toggle": true
+        },
+        "Show Event Pool Usage": false,
+        "Show Joining Players": false
+    },
+    "Self": {
+        "Controllable Animations": false,
+        "Fast Run": false,
+        "God Mode": false,
+        "Invisible": false,
+        "Never Wanted": false,
+        "No Gravity": false,
+        "No Ragdoll": false,
+        "Peds Ignore Player": false,
+        "Regen Armor": false,
+        "Regen Health": false,
+        "Regen Health In Cover": false,
+        "Small Player": false,
+        "Super Jump": false,
+        "Unlimited Special Ability": false,
+        "Walk Through Walls": false
+    },
+    "Settings": {
+        "Auto Save Settings": true,
+        "Controls": {
+            "Anti Crash Camera Hotkey": false,
+            "Anti Crash Camera Key": 116,
+            "Back": 8,
+            "Controller Bind 1": 203,
+            "Controller Bind 2": 206,
+            "Down": 40,
+            "Left": 37,
+            "Open": 115,
+            "Right": 39,
+            "Select": 13,
+            "Up": 38
+        },
+        "Language File": "",
+        "Mouse Support": false,
+        "Position": {
+            "X": 0.10000000149011612,
+            "Y": 0.0
+        },
+        "Smooth Scroll": true
+    },
+    "Vehicle": {
+        "Auto Clean": false,
+        "Auto Flip": false,
+        "Auto Repair": false,
+        "Drive On Walls": false,
+        "Drive On Water": false,
+        "Drive Under Water": false,
+        "God Mode": false,
+        "Horn Boost": false,
+        "Invisible": false,
+        "Keep Engine On": false,
+        "Seat Belt": false,
+        "Spawner Settings": {
+            "Custom License Plate": true,
+            "Custom Paint": true,
+            "Delete Last": false,
+            "License Plate Text": "Wardens",
+            "Spawn Air Vehicles High": false,
+            "Spawn Effects": false,
+            "Spawn Upgraded": false,
+            "Teleport In": false
+        },
+        "Stick To Ground": false,
+        "Unlimited Boost": false
+    },
+    "Weapon": {
+        "Aimbot": {
+            "Ped Range": 100.0,
+            "Player Range": 500.0
+        },
+        "Airstrike Gun": false,
+        "Cartoon Gun": false,
+        "Drive It Gun": false,
+        "Entity Info Gun": false,
+        "Entity Removal Gun": false,
+        "Explosive Ammo": false,
+        "Explosive Melee": false,
+        "Fire Ammo": false,
+        "Grenade Trail": false,
+        "Infinite Parachutes": false,
+        "Model Swap Gun": false,
+        "No Reload": false,
+        "One Hit Kill": false,
+        "Rainbow Gun": false,
+        "Rapid Fire": false,
+        "Teleport Gun": false
+    },
+    "World": {
+        "Teleport": {
+            "Auto Teleport To Waypoint": false,
+            "Particle Effects": false,
+            "Sound Effects": false
+        },
+        "Time": {
+            "Show System Time": false,
+            "Sync With System": false
+        }
+    }
+}

@@ -1,0 +1,130 @@
+
+IMPORTANT
+-The files in this menu should not be shared publicly
+-Keyboard and mouse users should disable controller support as this can cause some issues (WASD keys)
+-Some functions in the menu, e.g. sync config settings, may require admin privileges - right click on "GTA5.exe", go to properties, compatibility, and check "Run this program as an administrator". Repeat this for "GTAVLauncher.exe"
+
+INSTALL
+1. To install, copy all files from the "Install" folder into your GTA V directory
+Steam Version: C:\Program Files (x86)\Steam\steamapps\common\Grand Theft Auto V
+Social Club version :C:\Program Files\Rockstar Games\Grand Theft Auto V
+2. Make sure you have Visual C++ Redistributable 2015 installed (x64) - https://www.microsoft.com/en-us/download/details.aspx?id=52685
+3. If upgrading from a previous version, remove the previous files from your directory except for your config file and saved items
+4. Start GTA V and enter your Jordans Menu forum username and password when loaded. This will be saved to JordanConfig.ini, which you can manually edit if needed.
+
+MENU NAVIGATION KEYS
+Open the menu with Numpad * (keyboard) or LB + DPAD Right (controller)
+Navigate the menu with Numpad 8 2 4 6 or DPAD
+Select option with Numpad 5 or Controller A
+Go back with Numpad 0 or Controller B
+Alt keyboard layout - F6, Enter, Backspace, up/down/left/right arrow keys
+Alt controller open - RB + X
+
+HOTKEYS
+Fly mode - ] and [
+Vehicle rockets - Numpad plus(+) or press horn
+Speed boost - Numpad 9 or RT + A
+Instant stop - Numpad 3 or LT + DPAD Down
+Quick spawn vehicle - Numpad subtract
+Anti-crash cam toggle - F4
+Change drive/walk on air height - arrow keys UP and DOWN
+Vehicle jump hotkey (controller) - RT + X
+
+CUSTOM HOTKEYS
+Hotkey 1 - =+ 
+Hotkey 2 - ;:
+Hotkey 3 - Caps lock
+Hotkey 4 - F11
+Hotkey 5 - F7
+Hotkey 6 - F10
+Hotkey 7 - F8
+Hotkey 8 - F9
+Hotkey 9 - F5
+Hotkey 10 - F12
+Controller Hotkey 1 - RB + DPAD Right
+Controller Hotkey 2 - LB + DPAD Down
+
+FREECAM KEYS
+Toggle ON/OFF - F12
+Move forward - W
+Move up - Q / RT
+Move down - Z / LT
+Change speed - Shift / X
+
+AIRBRAKE MODE KEYS
+Keyboard
+Q/Z - Move Up/Down
+A/D - Rotate Left/Right
+W/S - Move Forward/Back
+Shift - Toggle Move Speed
+Controller
+Triggers - Move Up/Down
+Left Stick - Rotate, Move Forward/Back
+A - Toggle Move Speed
+
+TROUBLESHOOTING STEPS
+
+1. Make sure you have Visual C++ Redistributable 2015 installed - https://www.microsoft.com/en-us/download/details.aspx?id=52685
+2. Make sure your anti-virus has not blocked any files - add your GTA directory to your exclusions
+3. Make sure numlock is turned on
+4. Check that you copied the individual files from the install folder into your GTA V directory, not the install folder itself
+5. Temporarily remove the menu from your GTA V directory and change your startup settings so that the game loads into story mode
+6. Restart your computer
+7. Set alt keyboard layout to 1 in JordanConfig.ini and try opening the menu with F6
+8. Uninstall C++ 2015, restart your PC, install C++ 2015 x64 again from step 1
+9. Reinstall GTA V
+
+CREDITS:
+Sudo - Sudomod
+Alexander Blade - ScriptHookV, Native Trainer
+s0biet/gir489 - m0d s0beit v Redux
+Phokz - Tunables pointer
+MAFINS - Menya Baes
+5FDMark - Helped with numerous functions
+Mike Rohsoft - Helped with numerous functions
+
+Special thanks to:
+JackModZ - Chinese translation
+frozenchinafz - Chinese translation
+DatGuyKEK - Polish translation
+nebula - Polish translation
+Sneox20 - French translation
+Justin Welsch - French translation
+fingaweg - German translation
+MaDo-001 - German translation
+Malle - German translation
+RegLoiD - Russian translation
+ChickeN - Russian translation
+iYashka - Russian translation
+AleshQ - Russian translation
+Ronen1123 - Russian translation
+Arizo - Spanish translation
+Doobs - Spanish translation
+Satan - Spanish translation
+Yoshy - Dutch translation
+Staticn35 - Dutch translation
+ColtOutram - Dutch translation
+¦NightSh4d3¦ - Swedish translation
+BananaBeast - Swedish translation
+ekinaforcer - Finnish translation
+darkwolf_66 - Portuguese Brazilian translation
+hotdog_stinks - Japanese translation
+
+CHANGELOG v6.4.2
+Bugfix: saving the current object to a map mod did not work correctly with objects spawned from recently added categories
+Added option to remove/fix individual vehicle doors (vehicle mods, door control)
+
+CHANGELOG v6.4.1
+Bugfix: save all attached vehicles option did not work correctly if you changed vehicle using the "select vehicle" option (misc options, object spawner)
+Added option to delete vehicles in the object spawner menu
+Nearby vehicle and ped options can now be saved (world)
+
+CHANGELOG v6.4
+Added option to attach spawned vehicles to current vehicle (misc options, object spawner)
+Added option to clone current object (misc options, object spawner)
+Added option to reset parameters when attaching objects to vehicles (misc options, object spawner)
+Added option personal menu title (settings, menu settings)
+Added option to hide the menu name (settings, menu settings)
+Added a delete object submenu to delete objects that are not currently selected (misc options, object spawner)
+Improved the ESP box options when players are in a vehicle
+Saved vehicles now save/load the vehicle door broken state

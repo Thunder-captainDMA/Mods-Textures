@@ -1,0 +1,250 @@
+[2019-4-2 19:25:11] [Info] Phantom-X Injected
+[2019-4-2 19:25:16] [Info] Pointers initialized.
+[2019-4-2 19:25:16] [Info] Waiting for the game to load.
+[2019-4-2 19:25:30] [Info] Phantom-X Injected
+[2019-4-2 19:25:34] [Info] Pointers initialized.
+[2019-4-2 19:25:34] [Info] Waiting for the game to load.
+[2019-4-2 19:25:35] [Info] Phantom-X Injected
+[2019-4-2 19:25:36] [Info] Phantom-X Injected
+[2019-4-2 19:25:39] [Info] Pointers initialized.
+[2019-4-2 19:25:39] [Info] Waiting for the game to load.
+[2019-4-2 19:25:40] [Info] Pointers initialized.
+[2019-4-2 19:25:40] [Info] Waiting for the game to load.
+[2019-4-2 19:28:40] [Info] Phantom-X Injected
+[2019-4-2 19:28:44] [Info] Pointers initialized.
+[2019-4-2 19:28:44] [Info] The game is already loaded.
+[2019-4-2 19:28:44] [Info] Fiber pool initialized.
+[2019-4-2 19:28:44] [Info] Created hook 'Script hook'.
+[2019-4-2 19:28:44] [Info] Created hook 'ConvertThreadToFiber'.
+[2019-4-2 19:28:44] [Info] Created hook 'Event Handler'.
+[2019-4-2 19:28:44] [Info] Created hook 'Net Event'.
+[2019-4-2 19:28:44] [Info] Created hook 'Get Label Text'.
+[2019-4-2 19:28:44] [Info] Removed hook 'Get Label Text',
+[2019-4-2 19:28:44] [Info] Removed hook 'Net Event',
+[2019-4-2 19:28:44] [Info] Removed hook 'Event Handler',
+[2019-4-2 19:28:44] [Info] Removed hook 'ConvertThreadToFiber',
+[2019-4-2 19:28:44] [Info] Removed hook 'Script hook',
+[2019-4-2 19:28:44] [Error] Failed to fix hook address for 'SPCWH'
+[2019-4-2 19:31:23] [Info] Phantom-X Injected
+[2019-4-2 19:31:27] [Info] Pointers initialized.
+[2019-4-2 19:31:27] [Info] Waiting for the game to load.
+[2019-4-2 19:31:44] [Info] The game has loaded.
+[2019-4-2 19:31:44] [Info] Fiber pool initialized.
+[2019-4-2 19:31:44] [Info] Created hook 'Script hook'.
+[2019-4-2 19:31:44] [Info] Created hook 'ConvertThreadToFiber'.
+[2019-4-2 19:31:44] [Info] Created hook 'Event Handler'.
+[2019-4-2 19:31:44] [Info] Created hook 'Net Event'.
+[2019-4-2 19:31:44] [Info] Created hook 'Get Label Text'.
+[2019-4-2 19:31:44] [Info] Created hook 'SPCWH'.
+[2019-4-2 19:31:44] [Info] Created hook 'DCAH'.
+[2019-4-2 19:31:44] [Info] Created hook 'IDP'.
+[2019-4-2 19:31:44] [Info] Created hook 'MCBS'.
+[2019-4-2 19:31:44] [Info] Hooking initialized.
+[2019-4-2 19:31:44] [Info] Scripts registered.
+[2019-4-2 19:31:44] [Info] Enabled hook 'Event Handler'.
+[2019-4-2 19:31:44] [Info] Enabled hook 'Script hook'.
+[2019-4-2 19:31:44] [Info] Raw Files Registered
+[2019-4-2 19:31:44] [Info] Particle list generated. Count [1964]
+[2019-4-2 19:31:44] [Info] Enabled hook 'ConvertThreadToFiber'.
+[2019-4-2 19:31:45] [Info] Object list generated
+[2019-4-2 19:31:45] [Info] Enabled hook 'Net Event'.
+[2019-4-2 19:31:45] [Info] Enabled hook 'Get Label Text'.
+[2019-4-2 19:31:45] [Info] Enabled hook 'SPCWH'.
+[2019-4-2 19:31:45] [Info] Enabled hook 'DCAH'.
+[2019-4-2 19:31:45] [Info] Enabled hook 'IDP'.
+[2019-4-2 19:31:45] [Info] Enabled hook 'MCBS'.
+[2019-4-2 19:31:45] [Info] Hooking enabled.
+[2019-4-2 19:31:45] [Info] Animation list generated
+[2019-4-2 19:31:45] [Info] Vehicle list generated
+[2019-4-2 19:31:45] [Info] Ped models generated. Count: [789]
+[2019-4-2 19:45:53] [Info] Phantom-X Injected
+[2019-4-2 19:45:58] [Info] Pointers initialized.
+[2019-4-2 19:45:58] [Info] Waiting for the game to load.
+[2019-4-2 19:48:12] [Info] Phantom-X Injected
+[2019-4-2 19:48:16] [Info] Pointers initialized.
+[2019-4-2 19:48:16] [Info] Waiting for the game to load.
+[2019-4-2 19:48:31] [Info] The game has loaded.
+[2019-4-2 19:48:31] [Info] Fiber pool initialized.
+[2019-4-2 19:48:31] [Info] Created hook 'Script hook'.
+[2019-4-2 19:48:31] [Info] Created hook 'ConvertThreadToFiber'.
+[2019-4-2 19:48:31] [Info] Created hook 'Event Handler'.
+[2019-4-2 19:48:31] [Info] Created hook 'Net Event'.
+[2019-4-2 19:48:31] [Info] Created hook 'Get Label Text'.
+[2019-4-2 19:48:31] [Info] Removed hook 'Get Label Text',
+[2019-4-2 19:48:31] [Info] Removed hook 'Net Event',
+[2019-4-2 19:48:31] [Info] Removed hook 'Event Handler',
+[2019-4-2 19:48:31] [Info] Removed hook 'ConvertThreadToFiber',
+[2019-4-2 19:48:31] [Info] Removed hook 'Script hook',
+[2019-4-2 19:48:31] [Error] Failed to fix hook address for 'SPCWH'
+[2019-7-7 17:00:18] [Info] Phantom-X 6.4 Injected
+[2019-7-7 17:00:18] [Info] DC Started
+[2019-7-7 17:00:18] [Info] DC5
+[2019-7-7 17:00:18] [Info] SF Done
+[2019-7-7 17:00:18] [Info] SF2 Done
+[2019-7-7 17:00:22] [Info] Pointers initialized.
+[2019-7-7 17:00:22] [Info] Waiting for the game to load.
+[2019-7-7 17:00:59] [Info] The game has loaded.
+[2019-7-7 17:00:59] [Info] Renderer initialized.
+[2019-7-7 17:00:59] [Info] Fiber pool initialized.
+[2019-7-7 17:00:59] [Info] Created hook 'SetCursorPos'.
+[2019-7-7 17:00:59] [Info] Created hook 'Script hook'.
+[2019-7-7 17:00:59] [Info] Created hook 'ConvertThreadToFiber'.
+[2019-7-7 17:00:59] [Info] Created hook 'Event Handler'.
+[2019-7-7 17:00:59] [Info] Created hook 'Net Event'.
+[2019-7-7 17:00:59] [Info] Created hook 'Get Label Text'.
+[2019-7-7 17:00:59] [Info] Created hook 'SPCWH'.
+[2019-7-7 17:00:59] [Info] Created hook 'DCAH'.
+[2019-7-7 17:00:59] [Info] Created hook 'IDP'.
+[2019-7-7 17:00:59] [Info] Created hook 'MCBS'.
+[2019-7-7 17:00:59] [Info] Created hook 'Chat Msg'.
+[2019-7-7 17:00:59] [Info] Hooking initialized.
+[2019-7-7 17:00:59] [Info] Scripts registered.
+[2019-7-7 17:01:00] [Info] Enabled hook 'SetCursorPos'.
+[2019-7-7 17:01:00] [Info] Enabled hook 'Event Handler'.
+[2019-7-7 17:01:00] [Info] Enabled hook 'Script hook'.
+[2019-7-7 17:01:00] [Info] Raw Files Registered
+[2019-7-7 17:01:00] [Info] Particles FX generated
+[2019-7-7 17:01:00] [Info] Enabled hook 'ConvertThreadToFiber'.
+[2019-7-7 17:01:00] [Info] Object list generated
+[2019-7-7 17:01:00] [Info] Enabled hook 'Net Event'.
+[2019-7-7 17:01:00] [Info] Enabled hook 'Get Label Text'.
+[2019-7-7 17:01:00] [Info] Enabled hook 'SPCWH'.
+[2019-7-7 17:01:00] [Info] Enabled hook 'DCAH'.
+[2019-7-7 17:01:00] [Info] Enabled hook 'IDP'.
+[2019-7-7 17:01:00] [Info] Enabled hook 'MCBS'.
+[2019-7-7 17:01:00] [Info] Enabled hook 'Chat Msg'.
+[2019-7-7 17:01:00] [Info] Hooking enabled.
+[2019-7-7 17:01:00] [Info] Animation list generated
+[2019-7-7 17:01:00] [Info] Vehicle list generated
+[2019-7-7 17:01:00] [Info] Ped models generated. Count: [789]
+[2019-7-7 17:01:00] [Info] G Player Initialized
+[2019-7-7 17:01:00] [Info] Audio Engine Initialized
+[2019-7-7 17:05:21] [Info] Phantom-X 6.4 Injected
+[2019-7-7 17:05:21] [Info] DC Started
+[2019-7-7 17:05:21] [Info] DC5
+[2019-7-7 17:05:21] [Info] SF Done
+[2019-7-7 17:05:21] [Info] SF2 Done
+[2019-7-7 17:05:25] [Info] Pointers initialized.
+[2019-7-7 17:05:25] [Info] Waiting for the game to load.
+[2019-7-7 17:05:54] [Info] The game has loaded.
+[2019-7-7 17:05:54] [Info] Renderer initialized.
+[2019-7-7 17:05:54] [Info] Fiber pool initialized.
+[2019-7-7 17:05:54] [Info] Created hook 'SetCursorPos'.
+[2019-7-7 17:05:54] [Info] Created hook 'Script hook'.
+[2019-7-7 17:05:54] [Info] Created hook 'ConvertThreadToFiber'.
+[2019-7-7 17:05:54] [Info] Created hook 'Event Handler'.
+[2019-7-7 17:05:54] [Info] Created hook 'Net Event'.
+[2019-7-7 17:05:54] [Info] Created hook 'Get Label Text'.
+[2019-7-7 17:05:54] [Info] Created hook 'SPCWH'.
+[2019-7-7 17:05:54] [Info] Created hook 'DCAH'.
+[2019-7-7 17:05:54] [Info] Created hook 'IDP'.
+[2019-7-7 17:05:54] [Info] Created hook 'MCBS'.
+[2019-7-7 17:05:54] [Info] Created hook 'Chat Msg'.
+[2019-7-7 17:05:54] [Info] Hooking initialized.
+[2019-7-7 17:05:54] [Info] Scripts registered.
+[2019-7-7 17:05:54] [Info] Enabled hook 'SetCursorPos'.
+[2019-7-7 17:05:55] [Info] Enabled hook 'Event Handler'.
+[2019-7-7 17:05:55] [Info] Enabled hook 'Script hook'.
+[2019-7-7 17:05:55] [Info] Raw Files Registered
+[2019-7-7 17:05:55] [Info] Particles FX generated
+[2019-7-7 17:05:55] [Info] Enabled hook 'ConvertThreadToFiber'.
+[2019-7-7 17:05:55] [Info] Object list generated
+[2019-7-7 17:05:55] [Info] Enabled hook 'Net Event'.
+[2019-7-7 17:05:55] [Info] Enabled hook 'Get Label Text'.
+[2019-7-7 17:05:55] [Info] Enabled hook 'SPCWH'.
+[2019-7-7 17:05:55] [Info] Enabled hook 'DCAH'.
+[2019-7-7 17:05:55] [Info] Enabled hook 'IDP'.
+[2019-7-7 17:05:55] [Info] Enabled hook 'MCBS'.
+[2019-7-7 17:05:55] [Info] Enabled hook 'Chat Msg'.
+[2019-7-7 17:05:55] [Info] Hooking enabled.
+[2019-7-7 17:05:55] [Info] Animation list generated
+[2019-7-7 17:05:55] [Info] Vehicle list generated
+[2019-7-7 17:05:55] [Info] Ped models generated. Count: [789]
+[2019-7-7 17:05:55] [Info] G Player Initialized
+[2019-7-7 17:05:55] [Info] Audio Engine Initialized
+[2019-7-7 17:18:10] [Info] Phantom-X 6.4 Injected
+[2019-7-7 17:18:10] [Info] DC Started
+[2019-7-7 17:18:10] [Info] DC5
+[2019-7-7 17:18:10] [Info] SF Done
+[2019-7-7 17:18:10] [Info] SF2 Done
+[2019-7-7 17:18:15] [Info] Pointers initialized.
+[2019-7-7 17:18:15] [Info] Waiting for the game to load.
+[2019-7-7 17:19:08] [Info] The game has loaded.
+[2019-7-7 17:19:08] [Info] Renderer initialized.
+[2019-7-7 17:19:08] [Info] Fiber pool initialized.
+[2019-7-7 17:19:08] [Info] Created hook 'SetCursorPos'.
+[2019-7-7 17:19:08] [Info] Created hook 'Script hook'.
+[2019-7-7 17:19:08] [Info] Created hook 'ConvertThreadToFiber'.
+[2019-7-7 17:19:08] [Info] Created hook 'Event Handler'.
+[2019-7-7 17:19:08] [Info] Created hook 'Net Event'.
+[2019-7-7 17:19:08] [Info] Created hook 'Get Label Text'.
+[2019-7-7 17:19:08] [Info] Created hook 'SPCWH'.
+[2019-7-7 17:19:08] [Info] Created hook 'DCAH'.
+[2019-7-7 17:19:08] [Info] Created hook 'IDP'.
+[2019-7-7 17:19:08] [Info] Created hook 'MCBS'.
+[2019-7-7 17:19:08] [Info] Created hook 'Chat Msg'.
+[2019-7-7 17:19:08] [Info] Hooking initialized.
+[2019-7-7 17:19:08] [Info] Scripts registered.
+[2019-7-7 17:19:08] [Info] Enabled hook 'SetCursorPos'.
+[2019-7-7 17:19:08] [Info] Enabled hook 'Event Handler'.
+[2019-7-7 17:19:08] [Info] Enabled hook 'Script hook'.
+[2019-7-7 17:19:08] [Info] Enabled hook 'ConvertThreadToFiber'.
+[2019-7-7 17:19:08] [Info] Raw Files Registered
+[2019-7-7 17:19:08] [Info] Particles FX generated
+[2019-7-7 17:19:08] [Info] Enabled hook 'Net Event'.
+[2019-7-7 17:19:08] [Info] Object list generated
+[2019-7-7 17:19:08] [Info] Enabled hook 'Get Label Text'.
+[2019-7-7 17:19:08] [Info] Enabled hook 'SPCWH'.
+[2019-7-7 17:19:08] [Info] Enabled hook 'DCAH'.
+[2019-7-7 17:19:08] [Info] Enabled hook 'IDP'.
+[2019-7-7 17:19:08] [Info] Enabled hook 'MCBS'.
+[2019-7-7 17:19:08] [Info] Enabled hook 'Chat Msg'.
+[2019-7-7 17:19:08] [Info] Hooking enabled.
+[2019-7-7 17:19:09] [Info] Animation list generated
+[2019-7-7 17:19:09] [Info] Vehicle list generated
+[2019-7-7 17:19:09] [Info] Ped models generated. Count: [789]
+[2019-7-7 17:19:09] [Info] G Player Initialized
+[2019-7-7 17:19:09] [Info] Audio Engine Initialized
+[2019-7-7 17:24:24] [Info] Phantom-X 6.4 Injected
+[2019-7-7 17:24:24] [Info] DC Started
+[2019-7-7 17:24:24] [Info] DC5
+[2019-7-7 17:24:24] [Info] SF Done
+[2019-7-7 17:24:24] [Info] SF2 Done
+[2019-7-7 17:24:28] [Info] Pointers initialized.
+[2019-7-7 17:24:28] [Info] Waiting for the game to load.
+[2019-7-7 17:24:47] [Info] The game has loaded.
+[2019-7-7 17:24:47] [Info] Renderer initialized.
+[2019-7-7 17:24:47] [Info] Fiber pool initialized.
+[2019-7-7 17:24:47] [Info] Created hook 'SetCursorPos'.
+[2019-7-7 17:24:47] [Info] Created hook 'Script hook'.
+[2019-7-7 17:24:47] [Info] Created hook 'ConvertThreadToFiber'.
+[2019-7-7 17:24:47] [Info] Created hook 'Event Handler'.
+[2019-7-7 17:24:47] [Info] Created hook 'Net Event'.
+[2019-7-7 17:24:47] [Info] Created hook 'Get Label Text'.
+[2019-7-7 17:24:47] [Info] Created hook 'SPCWH'.
+[2019-7-7 17:24:47] [Info] Created hook 'DCAH'.
+[2019-7-7 17:24:47] [Info] Created hook 'IDP'.
+[2019-7-7 17:24:47] [Info] Created hook 'MCBS'.
+[2019-7-7 17:24:47] [Info] Created hook 'Chat Msg'.
+[2019-7-7 17:24:47] [Info] Hooking initialized.
+[2019-7-7 17:24:47] [Info] Scripts registered.
+[2019-7-7 17:24:47] [Info] Enabled hook 'SetCursorPos'.
+[2019-7-7 17:24:47] [Info] Enabled hook 'Event Handler'.
+[2019-7-7 17:24:47] [Info] Enabled hook 'Script hook'.
+[2019-7-7 17:24:47] [Info] Raw Files Registered
+[2019-7-7 17:24:47] [Info] Particles FX generated
+[2019-7-7 17:24:47] [Info] Enabled hook 'ConvertThreadToFiber'.
+[2019-7-7 17:24:47] [Info] Object list generated
+[2019-7-7 17:24:47] [Info] Enabled hook 'Net Event'.
+[2019-7-7 17:24:47] [Info] Enabled hook 'Get Label Text'.
+[2019-7-7 17:24:47] [Info] Enabled hook 'SPCWH'.
+[2019-7-7 17:24:47] [Info] Enabled hook 'DCAH'.
+[2019-7-7 17:24:47] [Info] Enabled hook 'IDP'.
+[2019-7-7 17:24:47] [Info] Enabled hook 'MCBS'.
+[2019-7-7 17:24:47] [Info] Enabled hook 'Chat Msg'.
+[2019-7-7 17:24:47] [Info] Hooking enabled.
+[2019-7-7 17:24:47] [Info] Animation list generated
+[2019-7-7 17:24:47] [Info] Vehicle list generated
+[2019-7-7 17:24:47] [Info] Ped models generated. Count: [789]
+[2019-7-7 17:24:47] [Info] G Player Initialized
+[2019-7-7 17:24:47] [Info] Audio Engine Initialized

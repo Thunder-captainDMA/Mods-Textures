@@ -1,0 +1,16 @@
+2019-04-02 19:11:20 *NORMAL*     Started on Windows 10.0.0.17763 x64. Driver status: 0xC0000225
+
+2019-04-02 19:11:25 *NORMAL*     Started on Windows 10.0.0.17763 x64. Driver status: 0xC0000225
+2019-04-02 19:25:11 *CRITICAL*   Injection initiated. Mode: 1, process type: 0, pid: 21464, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2019-04-02 19:25:11 *CRITICAL*   Injecting image 'C:\PhantomFiles\123.dll'
+2019-04-02 19:25:29 *CRITICAL*   Injection initiated. Mode: 1, process type: 0, pid: 21464, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2019-04-02 19:25:29 *CRITICAL*   Injecting image 'C:\PhantomFiles\123.dll'
+2019-04-02 19:25:34 *CRITICAL*   Injection initiated. Mode: 1, process type: 0, pid: 21464, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2019-04-02 19:25:34 *CRITICAL*   Injecting image 'C:\PhantomFiles\123.dll'
+2019-04-02 19:25:35 *CRITICAL*   Injection initiated. Mode: 1, process type: 0, pid: 21464, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2019-04-02 19:25:35 *CRITICAL*   Injecting image 'C:\PhantomFiles\123.dll'
+
+2019-04-02 19:28:37 *NORMAL*     Started on Windows 10.0.0.17763 x64. Driver status: 0xC0000225
+2019-04-02 19:28:39 *CRITICAL*   Injection initiated. Mode: 1, process type: 0, pid: 16120, mmap flags: 0x0, erasePE: 0, unlink: 0, thread hijack: 0, init routine: '', init arg: ''
+2019-04-02 19:28:39 *CRITICAL*   Injecting image 'C:\PhantomFiles\123.dll'
+

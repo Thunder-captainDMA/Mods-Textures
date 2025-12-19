@@ -1,0 +1,6 @@
+﻿[Favourite]
+State = 1
+
+
+[Action]
+Do = NonHostKick

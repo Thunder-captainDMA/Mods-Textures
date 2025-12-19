@@ -1,0 +1,12 @@
+CHANGELOG 0.9.0 (Misc Update)
+- IMPROVED Drive it Gun (Weapons Mods)
+- ADDED Money Gun (Player Options)
+- ADDED Max Upgrades (Player Options/Vehicle Options)
+- ADDED Delete All Upgrades (Player Options/Vehicle Options)
+- ADDED Remote Force To Mission (Remote Features)
+- ADDED/IMPROVED Enemy Spawner (Obj/Ped/Bodyguard Spawner)
+- ADDED/IMPROVED Bodyguard Spawner (Obj/Ped/Bodyguard Spawner)
+- FIXED Attach to current vehicle, the rotation edition didn't work (Obj/Ped/Bodyguard Spawner)
+
+- [VIP Version Only] ADDED Disable CEO for all players (Online Options)
+- [VIP Version Only] ADDED Custom Script Hook V to load singleplayer mods in online (Addons)

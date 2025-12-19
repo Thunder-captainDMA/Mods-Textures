@@ -1,0 +1,18 @@
+<SpawnerSettings>
+  <Clothing>
+    <_0 drawable="0" texture="0" palette="0" />
+    <_1 drawable="0" texture="0" palette="0" />
+    <_2 drawable="4" texture="0" palette="0" />
+    <_3 drawable="4" texture="3" palette="0" />
+    <_4 drawable="8" texture="0" palette="0" />
+    <_5 drawable="0" texture="0" palette="0" />
+    <_6 drawable="12" texture="11" palette="0" />
+    <_7 drawable="0" texture="0" palette="0" />
+    <_8 drawable="14" texture="0" palette="1701601648" />
+    <_9 drawable="0" texture="0" palette="6648948" />
+    <_10 drawable="0" texture="0" palette="0" />
+    <_11 drawable="0" texture="0" palette="0" />
+  </Clothing>
+</SpawnerSettings>
+<SpawnerPlacements>
+</SpawnerPlacements>

@@ -1,0 +1,121 @@
+{
+    "Format": 1.3,
+    "Theme": {
+        "Colors": {
+            "Footer": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Footer Arrows": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Header": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Header Text": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Option Description Box": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Option Text": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Option Toggles": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Options Background": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Player Info Background": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Player Info Header": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Player Info Header Text": {
+                "Alpha": 0,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Selected Option Background": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Selected Option Text": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Selected Submenu Arrows": {
+                "Alpha": 255,
+                "Blue": 0,
+                "Green": 0,
+                "Red": 0
+            },
+            "Submenu Arrows": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            },
+            "Subtitle": {
+                "Alpha": 255,
+                "Blue": 255,
+                "Green": 255,
+                "Red": 255
+            }
+        },
+        "Other": {
+            "Menu Options": 14
+        },
+        "Textures": {
+            "Animated Header Name": "paragon",
+            "Dictionary": "Textures_Paragon",
+            "Footer Arrows": true,
+            "Footer Background": true,
+            "Header": true,
+            "Option Background": true,
+            "Option Description Box": true,
+            "Player Info Background": true,
+            "Player Info Header": true,
+            "Selected Option Background": true,
+            "Submenu Arrows": true,
+            "Subtitle Bar": true,
+            "Toggles": true
+        }
+    }
+}

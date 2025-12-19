@@ -1,0 +1,79 @@
+{
+    "Main colour": {
+        "Red": 30,
+        "Green": 144,
+        "Blue": 255,
+        "Alpha": 255
+    },
+    "Title rectangle": {
+        "Red": 14,
+        "Green": 14,
+        "Blue": 14,
+        "Alpha": 230
+    },
+    "Scroller": {
+        "Default": true,
+        "Red": 255,
+        "Green": 255,
+        "Blue": 255,
+        "Alpha": 255
+    },
+    "Scroller left": {
+        "Red": 17,
+        "Green": 31,
+        "Blue": 42,
+        "Alpha": 255
+    },
+    "Scroller right": {
+        "Red": 93,
+        "Green": 131,
+        "Blue": 143,
+        "Alpha": 255
+    },
+    "Selected option": {
+        "Red": 0,
+        "Green": 0,
+        "Blue": 0,
+        "Alpha": 255
+    },
+    "Fonts": {
+        "Title": 1,
+        "Break": 1,
+        "Option": 0,
+        "Option font size": 0.4000000059604645,
+        "Value": 0,
+        "Value font size": 0.4000000059604645,
+        "Details": 0,
+        "Option counter": 0
+    },
+    "Breaks": {
+        "Red": 170,
+        "Green": 170,
+        "Blue": 170,
+        "Alpha": 235
+    },
+    "Marker": {
+        "Red": 30,
+        "Green": 144,
+        "Blue": 255,
+        "Alpha": 160
+    },
+    "Menu": {
+        "X": 0.22699999809265138,
+        "Width": 0.23000000417232514
+    },
+    "Keys": {
+        "Open": 106,
+        "Close": 96,
+        "Enter": 101,
+        "Left": 100,
+        "Right": 102,
+        "Up": 104,
+        "Down": 98,
+        "Input": 103,
+        "Favourite": 105
+    },
+    "Header": {
+        "Current header": ""
+    }
+}
